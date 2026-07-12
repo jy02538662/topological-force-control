@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+title: "Topological Embodied Loop: Zero-Training Industrial Stress Demo"
+message: "If you use this project in research or presentations, please cite it using this metadata."
+type: software
+authors:
+  - name: "Topological Embodied Loop contributors"
+repository-code: "https://github.com/your-username/topological-embodied-loop"
+abstract: "A zero-training topological force-control demo for industrial-style insertion in MuJoCo, combining visual topology, force demodulation, metric contraction, and generic relief/recenter/recommit contact regimes."
+keywords:
+  - robotics
+  - force control
+  - insertion
+  - MuJoCo
+  - topology
+  - zero training
+license: "LicenseRef-NonCommercial-Source-Available-1.0"
+version: "0.1.0"
+date-released: "2026-07-12"

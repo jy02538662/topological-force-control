@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Logs and temporary outputs
+*.log
+*.tmp
+
+# Local experiment artifacts
+results/*.npz
+results/*training*.json
+results/*diagnosis*.json
+results/hard_seeds.json
+
+# Keep presentation artifacts by default
+!results/benchmark_results.json
+!results/industrial_stress_results.json
+!results/demo_comparison.mp4
+!results/demo_comparison.gif
